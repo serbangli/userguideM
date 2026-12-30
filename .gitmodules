@@ -1,0 +1,3 @@
+[submodule "testeSM"]
+	path = testeSM
+	url = https://github.com/serbangli/testCF_sm.git
